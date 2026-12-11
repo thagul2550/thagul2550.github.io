@@ -28,7 +28,7 @@ function setLanguage(lang) {
       continue;
     }
     const source = nodes.map((textNode) => textNode.nodeValue).join("");
-    const translation = dictionary[source.replace(/\s+/g, " ").trim()];
+    const translation = parent.dataset.th ?? dictionary[source.replace(/\s+/g, " ").trim()];
     if (translation) {
       parent.dataset.enNodes = JSON.stringify(nodes.map((textNode) => textNode.nodeValue));
       nodes[0].nodeValue = translation;
