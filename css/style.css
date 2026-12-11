@@ -914,6 +914,7 @@ body.contact-page .profile-photo::before {
 body.contact-page .profile-photo img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: 18px;
