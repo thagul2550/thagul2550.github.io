@@ -80,6 +80,16 @@ nav a {
   color: var(--blue);
   box-shadow: inset 0 -2px;
 }
+.language {
+  font: 750 14px Manrope, sans-serif;
+  color: var(--blue);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.language:hover { background: #e2eaff; }
 .brand {
   line-height: 0;
 }
