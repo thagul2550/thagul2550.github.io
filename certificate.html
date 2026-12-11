@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Certificates | Thagul Nantasuwan</title>
+    <title>Achievements | Thagul Nantasuwan</title>
     <meta
       name="description"
-      content="Browse training, competition and AI certificates."
+      content="Filter certificates, competition results and projects by topic and year."
     />
     <link rel="icon" href="assets/tn.svg" type="image/svg+xml" />
     <link
@@ -16,7 +16,7 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="css/style.css?v=3" />
+    <link rel="stylesheet" href="css/style.css?v=4" />
   </head>
   <body class="certificate">
     <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +31,7 @@
       <nav aria-label="Main">
         <a href="index.html">Home</a><a href="projects.html">Projects</a
         ><a href="about.html">About</a
-        ><a href="certificate.html" aria-current="page">Certificates</a>
+        ><a href="certificate.html" aria-current="page">Achievements</a>
       </nav>
       <a class="contact" href="mailto:thagul2550@gmail.com"
         >Email me
@@ -48,78 +48,499 @@
       ></a>
     </header>
     <main id="main">
-      <h1>Certificates</h1>
-      <h2>2026</h2>
-      <section id="aihack-selection">
-        <strong>Aihack Thailand 2026 · Selection round</strong>
-        <p>Certificate of participation · November 7–14, 2026</p>
-        <a href="about.html#aihack-final"
-          >See the final round result and team photo →</a
-        >
-      </section>
-      <p>
-        Foundation AI (Theory), AIAT · April<br />Super AI Engineer Season 6 ·
-        Three practice hackathons in March
-      </p>
-      <div class="label">
-        <label
-          >Find a certificate
-          <input
-            type="search"
-            id="search"
-            placeholder="Search by title"
-            autocomplete="off" /></label
-        ><output aria-live="polite"></output>
-      </div>
-      <div class="cert-list">
-        <div hidden>
-          <small>Certificate gallery</small>
+      <h1>Achievements</h1>
+      <form hidden id="filters" role="search">
+        <div class="switches" role="group" aria-label="Type">
+          <button type="button" data-kind="all" aria-pressed="true">All</button
+          ><button type="button" data-kind="certificate" aria-pressed="false">
+            Certificates</button
+          ><button type="button" data-kind="competition" aria-pressed="false">
+            Competitions</button
+          ><button type="button" data-kind="project" aria-pressed="false">
+            Projects
+          </button>
         </div>
-        <a class="cert" href="assets/images/superai.png"
-          >Foundation AI (Theory) <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/posn.jpg"
-          >POSN Camp <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/aiat.jpg"
-          >AI Beginner <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/cai.png"
-          >CAI Camp Gen 7 <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/supa.png"
-          >AI Innovator Show & Share Day: South Region <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/Ai.jpg"
-          >Super AI Engineer Season 5 (National AI Exhibition) <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/WRG.png">WRG <span>↗</span></a>
-        <a class="cert" href="assets/images/google.png"
-          >Google AI Essentials <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/cyber2025.png"
-          >Thailand Cyber Top Talent 2025 (Senior) <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/ai-engineer.png"
-          >AI Engineer <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/cyber2024.png"
-          >Thailand Cyber Top Talent 2024 (Junior) <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/vision.png"
-          >Professional Computer Vision Development with OpenCV
-          <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/dt.png"
-          >Business Design for Success through Design Thinking <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/py.png"
-          >Python Programming Upskilling for Developer Path <span>↗</span></a
-        >
-        <a class="cert" href="assets/images/nn.png"
-          >Deep Dive into Neural Network AI <span>↗</span></a
-        >
-      </div>
+        <div class="controls">
+          <label
+            >Search<input
+              type="search"
+              id="search"
+              placeholder="Title, skill or organizer"
+              autocomplete="off"
+          /></label>
+          <label
+            >Topic<select id="topic">
+              <option value="all">All topics</option>
+              <option value="ai">AI</option>
+              <option value="code">Programming</option>
+              <option value="web">Web</option>
+              <option value="cyber">Cybersecurity</option>
+              <option value="robotics">Robotics</option>
+              <option value="design">Design</option>
+            </select></label
+          >
+          <label
+            >Year<select id="year">
+              <option value="all">All years</option>
+              <option>2026</option>
+              <option>2025</option>
+              <option>2024</option>
+              <option>2022</option>
+            </select></label
+          >
+        </div>
+        <div class="results">
+          <output aria-live="polite"></output
+          ><button type="reset">Reset filters</button>
+        </div>
+      </form>
+      <section class="year">
+        <h2>2026</h2>
+        <ul>
+          <li
+            class="record"
+            data-type="competition"
+            data-topic="ai"
+            data-year="2026"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Aihack Thailand · Final round</h3>
+              <p>Team award · Top 10 on the AUC leaderboard · THB 3,000</p>
+            </div>
+            <a
+              class="more"
+              href="about.html#aihack-final"
+              aria-label="Final result — Aihack Thailand · Final round"
+              >Final result <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            id="aihack-selection"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2026"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Aihack Thailand · Selection round</h3>
+              <p>Certificate of participation · November 7–14</p>
+            </div>
+            <a
+              class="more"
+              href="about.html#aihack"
+              aria-label="Event details — Aihack Thailand · Selection round"
+              >Event details <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="project"
+            data-topic="web code"
+            data-year="2026"
+          >
+            <div class="tags">
+              <span class="web">Web</span><span class="code">Programming</span>
+            </div>
+            <div>
+              <h3>Food ordering frontend</h3>
+              <p>Angular · TypeScript · Customer and admin views</p>
+            </div>
+            <a
+              class="more"
+              href="projects.html#food-order-frontend"
+              aria-label="View project — Food ordering frontend"
+              >Project <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2026"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Foundation AI (Theory)</h3>
+              <p>AIAT · Super AI Engineer Season 6 · April 18</p>
+            </div>
+            <a
+              class="more"
+              href="about.html#training"
+              aria-label="Training details — Foundation AI (Theory)"
+              >Training details <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai"
+            data-year="2026"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>FanMai RAG Hackathon</h3>
+              <p>AIAT · Practice round · Met the score threshold on March 29</p>
+            </div>
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai code"
+            data-year="2026"
+          >
+            <div class="tags">
+              <span class="ai">AI</span><span class="code">Programming</span>
+            </div>
+            <div>
+              <h3>Agentic Pipeline Hackathon</h3>
+              <p>AIAT · Practice round · Met the score threshold on March 27</p>
+            </div>
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai"
+            data-year="2026"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Data analysis hackathon</h3>
+              <p>AIAT · Practice round · Met the score threshold on March 21</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="year">
+        <h2>2025</h2>
+        <ul>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2025"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Super AI Engineer Season 5 · National AI Exhibition</h3>
+              <p>TestSmith · Selected for presentation</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/Ai.jpg"
+              aria-label="View certificate — Super AI Engineer Season 5 · National AI Exhibition"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="cyber"
+            data-year="2025"
+          >
+            <div class="tags"><span class="cyber">Cybersecurity</span></div>
+            <div>
+              <h3>Thailand Cyber Talent · Senior division</h3>
+              <p>Team participation · August 30</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/cyber2025.png"
+              aria-label="View certificate — Thailand Cyber Talent · Senior division"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2025"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Google AI Essentials</h3>
+              <p>Google · Coursera</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/google.png"
+              aria-label="View certificate — Google AI Essentials"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai code"
+            data-year="2025"
+          >
+            <div class="tags">
+              <span class="ai">AI</span><span class="code">Programming</span>
+            </div>
+            <div>
+              <h3>AI Innovator Show &amp; Share Day</h3>
+              <p>TestSmith · First runner-up, South Region</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/supa.png"
+              aria-label="View certificate — AI Innovator Show &amp; Share Day"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="project"
+            data-topic="ai code"
+            data-year="2025"
+          >
+            <div class="tags">
+              <span class="ai">AI</span><span class="code">Programming</span>
+            </div>
+            <div>
+              <h3>TestSmith</h3>
+              <p>Python · LangChain · Gemini · Algorithm tagging</p>
+            </div>
+            <a
+              class="more"
+              href="projects.html#test-smith"
+              aria-label="View project — TestSmith"
+              >Project <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2025"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Foundation AI (Theory)</h3>
+              <p>AIAT · Super AI Engineer Season 5</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/superai.png"
+              aria-label="View certificate — Foundation AI (Theory)"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+      </section>
+      <section class="year">
+        <h2>2024</h2>
+        <ul>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai"
+            data-year="2024"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Creative AI Camp Gen 7</h3>
+              <p>CP ALL · Best Innovation Award for 7-ELEVEN sign inspection</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/cai.png"
+              aria-label="View certificate — Creative AI Camp Gen 7"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="project"
+            data-topic="ai web"
+            data-year="2024"
+          >
+            <div class="tags">
+              <span class="ai">AI</span><span class="web">Web</span>
+            </div>
+            <div>
+              <h3>7-ELEVEN sign inspection</h3>
+              <p>Python · Keras · Streamlit · Computer vision</p>
+            </div>
+            <a
+              class="more"
+              href="projects.html#cai"
+              aria-label="View project — 7-ELEVEN sign inspection"
+              >Project <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="cyber"
+            data-year="2024"
+          >
+            <div class="tags"><span class="cyber">Cybersecurity</span></div>
+            <div>
+              <h3>Thailand Cyber Top Talent · Junior division</h3>
+              <p>Team participation · October 12</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/cyber2024.png"
+              aria-label="View certificate — Thailand Cyber Top Talent · Junior division"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2024"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>Deep Dive into Neural Network AI</h3>
+              <p>FutureSkill · August 15</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/nn.png"
+              aria-label="View certificate — Deep Dive into Neural Network AI"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="code"
+            data-year="2024"
+          >
+            <div class="tags"><span class="code">Programming</span></div>
+            <div>
+              <h3>Python Programming Upskilling for Developer Path</h3>
+              <p>FutureSkill · August 15</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/py.png"
+              aria-label="View certificate — Python Programming Upskilling for Developer Path"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="design"
+            data-year="2024"
+          >
+            <div class="tags"><span class="design">Design</span></div>
+            <div>
+              <h3>Business Design for Success through Design Thinking</h3>
+              <p>FutureSkill · August 15</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/dt.png"
+              aria-label="View certificate — Business Design for Success through Design Thinking"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai code"
+            data-year="2024"
+          >
+            <div class="tags">
+              <span class="ai">AI</span><span class="code">Programming</span>
+            </div>
+            <div>
+              <h3>Professional Computer Vision Development with OpenCV</h3>
+              <p>FutureSkill · August 13</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/vision.png"
+              aria-label="View certificate — Professional Computer Vision Development with OpenCV"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="ai"
+            data-year="2024"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>AI Beginner</h3>
+              <p>AIAT · July</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/aiat.jpg"
+              aria-label="View certificate — AI Beginner"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="ai"
+            data-year="2024"
+          >
+            <div class="tags"><span class="ai">AI</span></div>
+            <div>
+              <h3>AI Thailand Hackathon · AI Cooking</h3>
+              <p>NECTEC · AI Engineer</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/ai-engineer.png"
+              aria-label="View certificate — AI Thailand Hackathon · AI Cooking"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+          <li
+            class="record"
+            data-type="certificate"
+            data-topic="code"
+            data-year="2024"
+          >
+            <div class="tags"><span class="code">Programming</span></div>
+            <div>
+              <h3>POSN Computer Science Camp · Level 2</h3>
+              <p>Walailak University · Competitive programming</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/posn.jpg"
+              aria-label="View certificate — POSN Computer Science Camp · Level 2"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+      </section>
+      <section class="year">
+        <h2>2022</h2>
+        <ul>
+          <li
+            class="record"
+            data-type="competition certificate"
+            data-topic="robotics"
+            data-year="2022"
+          >
+            <div class="tags"><span class="robotics">Robotics</span></div>
+            <div>
+              <h3>World Robot Games Thailand Championship</h3>
+              <p>WRG · Top 16 teams</p>
+            </div>
+            <a
+              class="cert"
+              href="assets/images/WRG.png"
+              aria-label="View certificate — World Robot Games Thailand Championship"
+              >Certificate <span aria-hidden="true">↗</span></a
+            >
+          </li>
+        </ul>
+      </section>
     </main>
     <footer>
       <div>
@@ -153,46 +574,11 @@
       ></a>
     </footer>
     <dialog aria-label="Certificate preview">
-      <form method="dialog"><button>Close ×</button></form>
+      <form method="dialog">
+        <b id="preview-title"></b><button>Close ×</button>
+      </form>
       <img alt="" />
     </dialog>
-    <script>
-      const search = document.querySelector("#search"),
-        items = [...document.querySelectorAll(".cert")];
-      function filter() {
-        let count = 0;
-        for (const a of items) {
-          a.hidden = !a.textContent
-            .toLowerCase()
-            .includes(search.value.trim().toLowerCase());
-          if (!a.hidden) count++;
-        }
-        document.querySelector("output").textContent = count
-          ? count + " of " + items.length + " shown"
-          : "No matches. Try another title.";
-      }
-      search.addEventListener("input", filter);
-      filter();
-      const preview = document.querySelector("dialog");
-      const image = preview.querySelector("img");
-      document.querySelectorAll(".cert").forEach((link) =>
-        link.addEventListener("click", (event) => {
-          if (
-            event.ctrlKey ||
-            event.metaKey ||
-            event.shiftKey ||
-            !preview.showModal
-          )
-            return;
-          event.preventDefault();
-          image.src = link.href;
-          image.alt = link.firstChild.textContent.trim();
-          preview.showModal();
-        }),
-      );
-      preview.addEventListener("click", (e) => {
-        if (e.target === preview) preview.close();
-      });
-    </script>
+    <script src="assets/archive.js" defer></script>
   </body>
 </html>

@@ -358,43 +358,6 @@ article:target h2,
 .team-photo img {
   max-width: 480px;
 }
-#aihack-selection {
-  padding: 15px 0;
-}
-#aihack-selection p {
-  margin: 5px 0;
-}
-.label {
-  margin-top: 30px;
-  padding: 20px 0;
-  gap: 14px;
-  flex-wrap: wrap;
-  border-top: 1px solid var(--line);
-}
-label {
-  font-weight: 750;
-}
-input {
-  font: inherit;
-  max-width: 100%;
-  padding: 10px 15px;
-  margin-left: 14px;
-  border: 1px solid #8693ae;
-  border-radius: 9px;
-  background: white;
-}
-output {
-  font-size: 14px;
-  color: var(--muted);
-}
-.cert {
-  padding: 17px 0;
-  gap: 12px;
-  border-top: 1px solid var(--line);
-}
-.cert span {
-  color: var(--blue);
-}
 [hidden] {
   display: none !important;
 }
@@ -572,5 +535,241 @@ button {
   }
   article img {
     display: none;
+  }
+}
+
+.certificate h1 {
+  margin-bottom: 26px;
+}
+.switches,
+.results,
+.archive-link,
+dialog form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.switches button,
+.results button {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 750;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  padding: 10px 18px;
+  margin: 0;
+  border-radius: 24px;
+}
+.switches button:hover {
+  border-color: var(--blue);
+}
+.switches [aria-pressed="true"] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+}
+.controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr 0.8fr;
+  gap: 18px;
+  margin-top: 24px;
+}
+.controls label {
+  min-width: 0;
+  font-size: 14px;
+}
+.controls input,
+.controls select {
+  background: white;
+  display: block;
+  width: 100%;
+  margin: 6px 0 0;
+  border: 1px solid #a7b5ce;
+  color: var(--ink);
+  height: 46px;
+  padding: 0 12px;
+  font:
+    500 16px Manrope,
+    Arial,
+    sans-serif;
+  border-radius: 9px;
+}
+.results {
+  justify-content: space-between;
+  padding: 10px 0 16px;
+}
+.results button {
+  padding: 10px 0;
+  background: none;
+  color: var(--blue);
+  border: 0;
+  font-size: 14px;
+}
+.results button:hover,
+.cert:hover {
+  text-decoration: underline;
+}
+.year {
+  display: grid;
+  grid-template-columns: 15% 1fr;
+  border-top: 2px solid var(--ink);
+  padding-bottom: 22px;
+}
+.year h2 {
+  color: var(--blue);
+  padding-top: 26px;
+  align-self: start;
+  position: sticky;
+  top: 12px;
+}
+.year ul {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.record {
+  display: grid;
+  grid-template-columns: 18% 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 23px 0;
+  scroll-margin-top: 30px;
+}
+.record + .record {
+  border-top: 1px solid var(--line);
+}
+.record:target {
+  background: #e5edff;
+}
+.record h3 {
+  font-size: 19px;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
+}
+.record p {
+  font-size: 15px;
+  margin: 5px 0 0;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.tags span {
+  font-size: 13px;
+  font-weight: 750;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #e2eaff;
+  color: #2342a2;
+}
+.tags .web,
+.tags .design {
+  background: #ffe8d3;
+  color: #903e0a;
+}
+.tags .code,
+.tags .robotics {
+  text-decoration: none;
+  background: #d7f4e9;
+  color: #105b46;
+}
+@media (max-width: 480px) {
+  .certificate .switches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.tags .cyber {
+  background: #ebe4ff;
+  color: #543296;
+}
+.record a,
+.archive-link a {
+  font-size: 14px;
+  color: var(--blue);
+  padding: 9px 0;
+}
+.record a {
+  white-space: nowrap;
+}
+.archive-link {
+  gap: 24px;
+  margin: -32px 0 36px;
+}
+dialog form {
+  justify-content: space-between;
+  max-width: 86vw;
+  padding: 4px 0 10px;
+}
+dialog b {
+  font-size: 15px;
+  max-width: 65ch;
+}
+dialog button {
+  margin: 0;
+}
+dialog img {
+  margin: auto;
+}
+@media (max-width: 950px) {
+  .year {
+    grid-template-columns: 1fr;
+  }
+  .year h2 {
+    position: static;
+    padding-top: 18px;
+  }
+  .record {
+    grid-template-columns: 150px 1fr auto;
+  }
+}
+@media (max-width: 730px) {
+  header nav {
+    font-size: clamp(12px, 3.45vw, 14px);
+  }
+  .controls {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 12px;
+  }
+  .controls label:first-child {
+    grid-column: 1/-1;
+  }
+  .record {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 18px 0;
+  }
+  .record a {
+    justify-self: start;
+    padding: 5px 0;
+  }
+  .switches {
+    gap: 6px;
+  }
+  .switches button {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  .record h3 {
+    font-size: 18px;
+  }
+  .year {
+    padding-bottom: 4px;
+  }
+  .archive-link {
+    margin: 0 0 26px;
+  }
+  .certificate h1 {
+    font-size: clamp(36px, 10vw, 60px);
+  }
+  .results {
+    gap: 4px;
+  }
+  .results output {
+    max-width: 62%;
   }
 }
