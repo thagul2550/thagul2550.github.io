@@ -109,10 +109,6 @@ nav a {
 .brand {
   line-height: 0;
 }
-.contact {
-  font-size: 15px;
-  color: var(--blue);
-}
 h1,
 h2,
 h3,
@@ -827,8 +823,7 @@ header > nav[aria-label="Main"] {
   justify-content: flex-start;
   gap: clamp(22px, 3.2vw, 46px);
 }
-header > .contact { margin-left: auto; }
-header > .language-switch { margin-left: clamp(14px, 2vw, 28px); }
+header > .language-switch { margin-left: auto; }
 .hero {
   position: relative;
   overflow: hidden;
@@ -934,17 +929,6 @@ body.contact-page .profile-facts > div {
 body.contact-page .profile-facts > div:last-child { border-bottom: 1px solid var(--line); }
 body.contact-page .profile-facts dt { color: var(--muted); font-size: 14px; }
 body.contact-page .profile-facts dd { margin: 0; overflow-wrap: anywhere; }
-body.contact-page .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
-body.contact-page .contact-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 16px;
-  border: 1px solid #c7d4f7;
-  border-radius: 9px;
-  background: #fff;
-  color: var(--blue);
-}
 body.projects main > h1 {
   margin: 34px 0 20px;
   font-size: clamp(46px, 5vw, 68px);
@@ -972,8 +956,7 @@ body.certificate .record:target { border-color: #9bb4f4; }
   header { margin-top: 8px; padding: 12px 13px 0; border-radius: 14px; }
   header > .brand { margin-right: 0; }
   header > nav[aria-label="Main"] { justify-content: space-between; gap: 5px; }
-  header > .contact { margin-left: auto; }
-  header > .language-switch { margin-left: 0; }
+  header > .language-switch { margin-left: auto; }
   .hero { min-height: 0; margin-top: 18px; padding: 28px 22px 18px; border-radius: 22px; }
   .hero .portrait { margin-top: 8px; }
   .work, .highlights { padding: 30px 0 38px; }
