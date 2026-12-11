@@ -35,6 +35,15 @@ function setLanguage(lang) {
       nodes.slice(1).forEach((textNode) => (textNode.nodeValue = ""));
     }
   }
+  for (const paragraph of document.querySelectorAll("[data-th]")) {
+    if (lang === "th") {
+      paragraph.dataset.enHtml ??= paragraph.innerHTML;
+      paragraph.textContent = paragraph.dataset.th;
+    } else if (paragraph.dataset.enHtml !== undefined) {
+      paragraph.innerHTML = paragraph.dataset.enHtml;
+      delete paragraph.dataset.enHtml;
+    }
+  }
   for (const button of document.querySelectorAll("[data-language-toggle]")) {
     button.setAttribute("aria-pressed", String(button.dataset.languageToggle === lang));
   }
