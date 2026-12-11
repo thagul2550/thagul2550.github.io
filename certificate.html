@@ -1,88 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Certificates</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Main CSS -->
-  <link rel="stylesheet" href="./css/style.css">
-</head>
-<body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a href="./index.html">Home</a>
-    <a href="./about.html">About</a>
-    <a href="./projects.html">Projects</a>
-    <a href="./certificate.html" class="active">Certificates</a>
-  </nav>
-</header>
-
-<main>
-<section class="cert-section">
-
-  <h1 class="cert-title">Certificates</h1>
-  <p class="cert-subtitle">Academic and professional achievements</p>
-
-  <div class="cert-scroll">
-    <div class="cert-grid">
-
-      <!-- ===== IMAGE CERTIFICATES ===== -->
-      <article class="cert-card image" data-src="assets/images/superai.png">Foundation AI (Theory)</article>
-      <article class="cert-card image" data-src="assets/images/posn.jpg">POSN Camp</article>
-      <article class="cert-card image" data-src="assets/images/aiat.jpg">AI Beginner</article>
-      <article class="cert-card image" data-src="assets/images/cai.png">CAI Camp Gen 7 </article>
-      <article class="cert-card image" data-src="assets/images/supa.png">AI Innovator Show & Share Day: South Region</article>
-      <article class="cert-card image" data-src="assets/images/Ai.jpg">Super AI Engineer Season 5 (National AI Exhibition)</article>
-      <article class="cert-card image" data-src="assets/images/WRG.png">WRG </article>
-
-      <!-- ===== PDF CERTIFICATES AS IMAGES ===== -->
-      <article class="cert-card image" data-src="assets/images/google.png">Google AI Essential</article>
-      <article class="cert-card image" data-src="assets/images/cyber2025.png">Thailand Cyber Top Talent 2025(Senior)</article>
-      <article class="cert-card image" data-src="assets/images/ai-engineer.png">AI Engineer</article>
-      <article class="cert-card image" data-src="assets/images/cyber2024.png">Thailand Cyber Top Talent 2024(Junior)</article>
-      <article class="cert-card image" data-src="assets/images/vision.png">Professional Computer Vision Development with OpenCV</article>
-      <article class="cert-card image" data-src="assets/images/dt.png">Business Design for Success through Design Thinking</article>
-      <article class="cert-card image" data-src="assets/images/py.png">Python Programming Upskilling for Developer Path</article>
-      <article class="cert-card image" data-src="assets/images/nn.png">Deep dive into Neural Network AI</article>
-
-    </div>
-  </div>
-
-</section>
-</main>
-
-<footer class="site-footer">
-</footer>
-
-<!-- ===== IMAGE MODAL ===== -->
-<div class="cert-modal" id="certModal">
-  <span class="cert-close" id="certClose">&times;</span>
-  <img id="certModalImg" alt="Certificate Image">
-</div>
-
-<script>
-  const modal = document.getElementById('certModal');
-  const modalImg = document.getElementById('certModalImg');
-  const closeBtn = document.getElementById('certClose');
-
-  document.querySelectorAll('.cert-card.image').forEach(card => {
-    card.addEventListener('click', () => {
-      modalImg.src = card.dataset.src;
-      modal.classList.add('active');
-    });
-  });
-
-  closeBtn.onclick = () => modal.classList.remove('active');
-  modal.onclick = (e) => {
-    if(e.target === modal) modal.classList.remove('active');
-  };
-</script>
-
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Certificates | Thagul Nantasuwan</title>
+    <meta
+      name="description"
+      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">TN<span>.</span></a>
+      <nav>
+        <a href="index.html">Home</a> <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a aria-current="page" href="certificate.html">Certificates</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Certificates<span>.</span></h1>
+      <h2>2026</h2>
+      <p>
+        Aihack Thailand selection round · November<br />Foundation AI (Theory),
+        AIAT · April<br />Super AI Engineer Season 6 · Three practice hackathons
+        in March
+      </p>
+      <div class="label">
+        <small>Earlier certificates · Open to view</small>
+      </div>
+      <a class="cert" href="assets/images/superai.png"
+        >Foundation AI (Theory) <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/posn.jpg">POSN Camp <span>↗</span></a>
+      <a class="cert" href="assets/images/aiat.jpg"
+        >AI Beginner <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/cai.png"
+        >CAI Camp Gen 7 <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/supa.png"
+        >AI Innovator Show & Share Day: South Region <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/Ai.jpg"
+        >Super AI Engineer Season 5 (National AI Exhibition) <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/WRG.png">WRG <span>↗</span></a>
+      <a class="cert" href="assets/images/google.png"
+        >Google AI Essentials <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/cyber2025.png"
+        >Thailand Cyber Top Talent 2025(Senior) <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/ai-engineer.png"
+        >AI Engineer <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/cyber2024.png"
+        >Thailand Cyber Top Talent 2024(Junior) <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/vision.png"
+        >Professional Computer Vision Development with OpenCV <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/dt.png"
+        >Business Design for Success through Design Thinking <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/py.png"
+        >Python Programming Upskilling for Developer Path <span>↗</span></a
+      >
+      <a class="cert" href="assets/images/nn.png"
+        >Deep dive into Neural Network AI <span>↗</span></a
+      >
+    </main>
+    <footer>
+      Thagul Nantasuwan
+      <div>
+        <a href="mailto:thagul2550@gmail.com"
+          >Email <span aria-hidden="true">↗</span></a
+        >
+        &nbsp;
+        <a href="https://github.com/thagul2550"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </footer>
+    <dialog aria-label="Certificate preview">
+      <form method="dialog"><button>Close ×</button></form>
+      <img alt="" />
+    </dialog>
+    <script>
+      const preview = document.querySelector("dialog");
+      const image = preview.querySelector("img");
+      document.querySelectorAll(".cert").forEach((link) =>
+        link.addEventListener("click", (event) => {
+          if (
+            event.ctrlKey ||
+            event.metaKey ||
+            event.shiftKey ||
+            !preview.showModal
+          )
+            return;
+          event.preventDefault();
+          image.src = link.href;
+          image.alt = link.firstChild.textContent.trim();
+          preview.showModal();
+        }),
+      );
+      preview.addEventListener("click", (e) => {
+        if (e.target === preview) preview.close();
+      });
+    </script>
+  </body>
 </html>

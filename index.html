@@ -1,116 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Thagul Nantasuwan | Portfolio</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<header class="site-header">
-  <div class="container">
-    <nav aria-label="main navigation">
-      <a class="active" href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="certificate.html">Certificates</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <!-- ===== HERO ===== -->
-  <section class="hero container fade-in">
-    <div class="hero-grid">
-
-      <!-- Left -->
-      <div class="hero-text">
-        <h1 class="hero-name">Thagul Nantasuwan</h1>
-
-        <div class="hero-tags">
-          <span>Software Developer</span>
-          <span>AI Enthusiast</span>
-          <span>Computer Engineering</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Thagul Nantasuwan</title>
+    <meta
+      name="description"
+      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">TN<span>.</span></a>
+      <nav>
+        <a aria-current="page" href="index.html">Home</a>
+        <a href="projects.html">Projects</a> <a href="about.html">About</a>
+        <a href="certificate.html">Certificates</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <small>Computer engineering · Bangkok, Thailand</small>
+          <h1>Thagul<br />Nantasuwan<span>.</span></h1>
+          <p>
+            I’m a computer engineering student at Chulalongkorn University. I
+            build tools that help people label programming problems, inspect
+            store signs and plan their day.
+          </p>
+          <div class="actions">
+            <a class="cta" href="projects.html">Explore projects →</a
+            ><a href="https://github.com/thagul2550"
+              >GitHub <span aria-hidden="true">↗</span></a
+            >
+          </div>
         </div>
-
-        <p class="hero-intro">
-          Computer Engineering student with experience in competitive programming
-          and a strong interest in web development and artificial intelligence.
-          Focused on building practical projects and continuously improving
-          technical skills through hands-on learning.
-        </p>
-
-        <div class="ctas">
-          <a class="btn btn-primary" href="projects.html">View Projects</a>
-          <a class="btn btn-secondary" href="about.html">Contact</a>
-        </div>
+        <figure>
+          <img
+            src="assets/images/profile.jpg"
+            alt="Thagul Nantasuwan"
+            width="1536"
+            height="2048"
+          />
+        </figure>
+      </section>
+      <div class="label">
+        <small>Selected projects</small
+        ><a href="projects.html">All projects →</a>
       </div>
-
-      <!-- Right -->
-      <div class="hero-avatar">
-        <img src="assets/images/cropped_image.png" alt="Profile photo">
+      <article id="test-smith">
+        <span class="num">01</span>
+        <div>
+          <h2><a href="projects.html#test-smith">TestSmith</a></h2>
+          <small>Python · LangChain · Gemini</small>
+          <p>Tagging programming problems with Gemini</p>
+        </div>
+        <div class="end">
+          <a aria-label="Read about TestSmith" href="projects.html#test-smith"
+            >↗</a
+          ><small>2025</small>
+        </div>
+      </article>
+      <article id="cai">
+        <span class="num">02</span>
+        <div>
+          <h2><a href="projects.html#cai">7-ELEVEN sign inspection</a></h2>
+          <small>Python · Keras · Streamlit</small>
+          <p>Sorting maintenance photos into four priority levels</p>
+        </div>
+        <div class="end">
+          <a
+            aria-label="Read about 7-ELEVEN sign inspection"
+            href="projects.html#cai"
+            >↗</a
+          ><small>2024</small>
+        </div>
+      </article>
+      <article id="food-order-frontend">
+        <span class="num">03</span>
+        <div>
+          <h2>
+            <a href="projects.html#food-order-frontend"
+              >Food ordering frontend</a
+            >
+          </h2>
+          <small>Angular · TypeScript</small>
+          <p>Connecting customer checkout and admin order views</p>
+        </div>
+        <div class="end">
+          <a
+            aria-label="Read about Food ordering frontend"
+            href="projects.html#food-order-frontend"
+            >↗</a
+          ><small>2026</small>
+        </div>
+      </article>
+    </main>
+    <footer>
+      Thagul Nantasuwan
+      <div>
+        <a href="mailto:thagul2550@gmail.com"
+          >Email <span aria-hidden="true">↗</span></a
+        >
+        &nbsp;
+        <a href="https://github.com/thagul2550"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
       </div>
-
-    </div>
-  </section>
-
-  <!-- ===== FEATURED PROJECTS ===== -->
-  <section class="content container">
-    <div class="section-title">
-      <h2>Featured Projects</h2>
-    </div>
-
-    <div class="projects-grid">
-      <article class="card">
-        <h3 class="project-title">
-          AI for Preventive Maintenance of 7-ELEVEN Signage
-        </h3>
-        <p class="project-desc">
-          AI-based system for inspecting store signage using photo inspection
-          to support preventive maintenance processes.
-        </p>
-        <div class="project-links">
-          <a href="projects.html">Details</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <h3 class="project-title">TestSmith</h3>
-        <p class="project-desc">
-          AI-assisted platform for automated problem generation,
-          grading, and test case management.
-        </p>
-        <div class="project-links">
-          <a href="projects.html">Details</a>
-        </div>
-      </article>
-
-      <article class="card">
-        <h3 class="project-title">Additional Work</h3>
-        <p class="project-desc">
-          Additional academic and personal projects related to programming,
-          system testing, and web development.
-        </p>
-        <div class="project-links">
-          <a href="projects.html">See all</a>
-        </div>
-      </article>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container small muted">
-    © <span id="year">2025</span> Thagul Nantasuwan ·
-    Built with HTML & CSS · GitHub Pages
-  </div>
-</footer>
-
-</body>
+    </footer>
+  </body>
 </html>

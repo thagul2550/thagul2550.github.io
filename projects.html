@@ -1,146 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="./css/style.css">
-  <style>
-    /* CSS สำหรับปุ่ม GitHub / Demo */
-    .project-links {
-      margin-top: 15px;
-    }
-
-    .project-links .btn {
-      display: inline-block;
-      padding: 8px 16px;
-      border-radius: 5px;
-      color: white;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background-color 0.3s;
-      margin-right: 10px;
-    }
-
-    .btn-github {
-      background-color: #1e40af;
-    }
-
-    .btn-github:hover {
-      background-color: #2563eb;
-    }
-
-    .btn-demo {
-      background-color: #10b981;
-    }
-
-    .btn-demo:hover {
-      background-color: #059669;
-    }
-  </style>
-</head>
-<body>
-
-<header class="site-header">
-  <nav class="nav">
-    <a href="./index.html">Home</a>
-    <a href="./about.html">About</a>
-    <a href="./projects.html" class="active">Projects</a>
-    <a href="./certificate.html">Certificates</a>
-  </nav>
-</header>
-
-<main>
-  <section class="projects-section">
-
-    <h1 class="projects-title">Projects</h1>
-    <p class="projects-subtitle">Selected academic and personal projects</p>
-
-    <div class="projects-grid">
-
-      <!-- Project 1 -->
-      <article class="project-card">
-        <div class="project-image">
-          <img src="./assets/images/cropped_image.png" alt="Portfolio Website">
-        </div>
-        <div class="project-info">
-          <span class="project-meta">July 2025 • Web Development</span>
-          <h3 class="project-name">Portfolio Website</h3>
-          <p class="project-desc">
-            Personal portfolio website showcasing projects, skills,
-            and experience with responsive design.
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projects | Thagul Nantasuwan</title>
+    <meta
+      name="description"
+      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">TN<span>.</span></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="certificate.html">Certificates</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Projects<span>.</span></h1>
+      <article id="test-smith">
+        <span class="num">01</span>
+        <div>
+          <h2>
+            <a href="https://github.com/thagul2550/test-smith">TestSmith</a>
+          </h2>
+          <small>Python · LangChain · Gemini</small>
+          <p>
+            A programming problem can involve several algorithms. TestSmith
+            converts a PDF into Markdown and asks Gemini to pick relevant tags
+            from a fixed vocabulary, such as binary search or dynamic
+            programming. The tagger is part of a larger project for generating
+            and grading programming exercises.
           </p>
-          <div class="project-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-          <div class="project-links">
-            <a href=https://github.com/thagul2550/thagul2550.github.io target="_blank" class="btn btn-github">GitHub</a>
-            <a href=https://thagul2550.github.io/ target="_blank" class="btn btn-demo">Demo</a>
-          </div>
+          <strong
+            >First runner-up, AI Innovator Show & Share Day (South Region).
+            Selected for the Super AI Engineer Season 5 National AI
+            Exhibition.</strong
+          >
+          <p>
+            <a href="https://github.com/WOI-Core/test-smith"
+              >Team repository ↗</a
+            >
+          </p>
+        </div>
+        <div class="end">
+          <a href="https://github.com/thagul2550/test-smith"
+            >Tagger code <span aria-hidden="true">↗</span></a
+          ><small>2025</small>
         </div>
       </article>
-
-      <!-- Project 2 -->
-      <article class="project-card">
-        <div class="project-image">
-          <img src="./assets/images/testsmith.png" alt="TestSmith">
-        </div>
-        <div class="project-info">
-          <span class="project-meta">2024 • Software Project</span>
-          <h3 class="project-name">TestSmith</h3>
-          <p class="project-desc">
-            Automated testing and evaluation platform designed
-            to support structured assessment workflows.
+      <article id="cai">
+        <span class="num">02</span>
+        <div>
+          <h2>
+            <a href="https://github.com/thagul2550/cai"
+              >7-ELEVEN sign inspection</a
+            >
+          </h2>
+          <small>Python · Keras · Streamlit</small>
+          <p>
+            Which signs need attention first? The app takes a batch of photos,
+            prepares each image for a Keras classifier and displays a
+            maintenance priority from 1 to 4 alongside the model’s confidence
+            score.
           </p>
-          <div class="project-tags">
-            <span>Python</span>
-            <span>Automation</span>
-            <span>Testing</span>
-          </div>
-          <div class="project-links">
-            <a href=https://github.com/WOI-Core target="_blank" class="btn btn-github">GitHub</a>
-          </div>
+          <strong>Best Innovation Award, CP ALL’s CAI Camp Gen 7.</strong>
+        </div>
+        <div class="end">
+          <a href="https://github.com/thagul2550/cai"
+            >Source code <span aria-hidden="true">↗</span></a
+          ><small>2024</small>
         </div>
       </article>
-
-      <!-- Project 3 -->
-      <article class="project-card">
-        <div class="project-image">
-          <img src="./assets/images/7eleven-ai.png" alt="AI Preventive Maintenance">
-        </div>
-        <div class="project-info">
-          <span class="project-meta">2024 • AI / Computer Vision</span>
-          <h3 class="project-name">
-            AI for Preventive Maintenance of 7-ELEVEN Signage
-          </h3>
-          <p class="project-desc">
-            AI-based photo inspection system for detecting signage
-            issues and enabling preventive maintenance.
+      <article id="food-order-frontend">
+        <span class="num">03</span>
+        <div>
+          <h2>
+            <a href="https://github.com/thagul2550/food-order-frontend"
+              >Food ordering frontend</a
+            >
+          </h2>
+          <small>Angular · TypeScript</small>
+          <p>
+            Customers can browse menus, place orders and review past purchases.
+            An admin view handles incoming orders. Angular route guards control
+            navigation, and an HTTP interceptor attaches a bearer token to API
+            requests.
           </p>
-          <div class="project-tags">
-            <span>AI</span>
-            <span>Computer Vision</span>
-            <span>Image Processing</span>
-          </div>
-          <div class="project-links">
-            <a href=https://github.com/thagul2550/cai target="_blank" class="btn btn-github">GitHub</a>
-          </div>
+        </div>
+        <div class="end">
+          <a href="https://github.com/thagul2550/food-order-frontend"
+            >Source code <span aria-hidden="true">↗</span></a
+          ><small>2026</small>
         </div>
       </article>
-
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-</footer>
-
-</body>
+      <article id="on-cloud-9-calc">
+        <span class="num">04</span>
+        <div>
+          <h2>
+            <a href="https://github.com/thagul2550/on-cloud-9-calc"
+              >On Cloud 9 festival planner</a
+            >
+          </h2>
+          <small>JavaScript · HTML · CSS</small>
+          <p>
+            Festivalgoers can select members and time slots across multiple
+            days, adjust ticket quantities and see the schedule on a timeline.
+            The planner exports a PDF to take to the festival.
+          </p>
+        </div>
+        <div class="end">
+          <a href="https://github.com/thagul2550/on-cloud-9-calc"
+            >Source code <span aria-hidden="true">↗</span></a
+          ><small>2026</small>
+        </div>
+      </article>
+    </main>
+    <footer>
+      Thagul Nantasuwan
+      <div>
+        <a href="mailto:thagul2550@gmail.com"
+          >Email <span aria-hidden="true">↗</span></a
+        >
+        &nbsp;
+        <a href="https://github.com/thagul2550"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </footer>
+  </body>
 </html>
