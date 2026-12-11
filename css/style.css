@@ -894,6 +894,27 @@ header > .language-switch { margin-left: clamp(14px, 2vw, 28px); }
 .highlights small { margin-bottom: 3px; }
 footer { padding: 28px 4px 42px; border-top: 1px solid var(--line); }
 body:not(.index) main > h1 { margin-top: 54px; }
+body.contact-page main > h1 { margin: 54px 0 14px; }
+body.contact-page .contact-card {
+  max-width: 760px;
+  padding: clamp(24px, 5vw, 48px);
+  margin: 24px 0 72px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(135deg, #fff, #edf2ff);
+}
+body.contact-page .contact-card p { margin: 14px 0 26px; }
+body.contact-page .contact-links { display: flex; flex-wrap: wrap; gap: 12px; }
+body.contact-page .contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 17px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  color: var(--blue);
+}
 body.projects main > h1 {
   margin: 34px 0 20px;
   font-size: clamp(46px, 5vw, 68px);
