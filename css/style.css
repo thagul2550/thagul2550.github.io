@@ -275,6 +275,25 @@ footer {
   }
 }
 
+.team-photo summary {
+  width: fit-content;
+  cursor: pointer;
+  color: #52645c;
+  font-size: 14px;
+  padding: 7px 0;
+}
+.team-photo summary:hover,
+.team-photo summary:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.team-photo img {
+  margin-top: 6px;
+  width: min(100%, 480px);
+  height: auto;
+  aspect-ratio: auto;
+  border-radius: 5px;
+}
 dialog {
   border: 0;
   padding: 12px;
