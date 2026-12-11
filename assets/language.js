@@ -8,9 +8,8 @@ const selectors={Home:"Home",Projects:"Projects",About:"About",Achievements:"Ach
 function setLanguage(lang){localStorage.setItem("portfolio-language",lang);document.documentElement.lang=lang;
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;
 while(node=walker.nextNode()){const original=node.parentElement?.dataset.en||node.nodeValue.trim();if(!original)continue;const translation=dictionary[original];if(lang==="th"&&translation){node.parentElement.dataset.en ||= original;node.nodeValue=node.nodeValue.replace(original,translation)}else if(lang==="en"&&node.parentElement?.dataset.en){node.nodeValue=node.nodeValue.replace(node.nodeValue.trim(),node.parentElement.dataset.en)}}
-for(const button of document.querySelectorAll("[data-language-toggle]"))button.textContent=lang==="en"?"ไทย":"English";
-for(const el of document.querySelectorAll("[data-language-toggle]"))el.setAttribute("aria-label",lang==="en"?"เปลี่ยนภาษาเป็นไทย":"Switch language to English");
+for(const button of document.querySelectorAll("[data-language-toggle]"))button.setAttribute("aria-pressed",String(button.dataset.languageToggle===lang));
 }
 const initial=localStorage.getItem("portfolio-language")||"en";setLanguage(initial);
-document.querySelectorAll("[data-language-toggle]").forEach(b=>b.addEventListener("click",()=>setLanguage(document.documentElement.lang==="en"?"th":"en")));
+document.querySelectorAll("[data-language-toggle]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.languageToggle)));
 

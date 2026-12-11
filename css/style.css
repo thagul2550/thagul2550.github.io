@@ -80,16 +80,32 @@ nav a {
   color: var(--blue);
   box-shadow: inset 0 -2px;
 }
-.language {
-  font: 750 14px Manrope, sans-serif;
-  color: var(--blue);
-  background: white;
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
   border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 8px 12px;
+  border-radius: 999px;
+  background: #edf1f8;
+  flex-shrink: 0;
+}
+.language-switch button {
+  min-width: 35px;
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: 750 12px/1.2 Manrope, sans-serif;
   cursor: pointer;
 }
-.language:hover { background: #e2eaff; }
+.language-switch button[aria-pressed="true"] {
+  background: white;
+  color: var(--blue);
+  box-shadow: 0 1px 4px #101e3920;
+}
+.language-switch button:hover { color: var(--blue); }
 .brand {
   line-height: 0;
 }
@@ -430,6 +446,8 @@ button {
     gap: 5px;
     font-size: 14px;
   }
+  header { column-gap: 12px; }
+  .language-switch { margin-left: auto; }
   .contact {
     font-size: 14px;
   }
