@@ -2,112 +2,250 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Home | Thagul Nantasuwan</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Thagul Nantasuwan | Software Developer</title>
     <meta
       name="description"
-      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+      content="Bangkok software developer and Chulalongkorn computer engineering student working on web applications and applied AI."
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/tn.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=3" />
   </head>
-  <body>
+  <body class="index">
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-      <a class="brand" href="index.html">TN<span>.</span></a>
-      <nav>
-        <a aria-current="page" href="index.html">Home</a>
-        <a href="projects.html">Projects</a> <a href="about.html">About</a>
-        <a href="certificate.html">Certificates</a>
+      <a class="brand" aria-label="Thagul Nantasuwan home" href="index.html"
+        ><svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true">
+          <path
+            fill="#234fe3"
+            d="M0 4h28l-5 8h-7v24H7V12H0zm21 15L31 4l9 16V4h8v32h-8L29 18v18h-8z"
+          /></svg
+      ></a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a
+        ><a href="projects.html">Projects</a><a href="about.html">About</a
+        ><a href="certificate.html">Certificates</a>
       </nav>
+      <a class="contact" href="mailto:thagul2550@gmail.com"
+        >Email me
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </header>
-    <main>
+    <main id="main">
       <section class="hero">
-        <div>
-          <small>Computer engineering · Bangkok, Thailand</small>
-          <h1>Thagul<br />Nantasuwan<span>.</span></h1>
+        <div class="intro">
+          <p class="role"><i></i> Software developer in Bangkok</p>
+          <h1>Thagul<br />Nantasuwan</h1>
           <p>
-            I’m a computer engineering student at Chulalongkorn University. I
-            build tools that help people label programming problems, inspect
-            store signs and order food.
+            I build web applications at
+            <a href="about.html#softsquare">SoftSquare</a> and study computer
+            engineering at Chulalongkorn University. My AI projects range from
+            tagging code problems to inspecting store signs.
           </p>
           <div class="actions">
-            <a class="cta" href="projects.html">Explore projects →</a
+            <a class="primary" href="projects.html">View projects</a
             ><a href="https://github.com/thagul2550"
-              >GitHub <span aria-hidden="true">↗</span></a
-            >
+              >GitHub
+              <svg
+                width="18"
+                height="18"
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M4 16 16 4M5 4h11v11" /></svg
+            ></a>
           </div>
         </div>
-        <figure>
+        <div class="portrait">
+          <div class="grid"></div>
           <img
             src="assets/images/profile.jpg"
-            alt="Thagul Nantasuwan"
             width="1536"
             height="2048"
+            alt="Thagul Nantasuwan"
+            fetchpriority="high"
           />
-        </figure>
+          <svg
+            viewBox="0 0 460 450"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          >
+            <path d="M58 135H24V64h66l29-29h57M345 406h68v-52l26-26v-54" />
+            <circle cx="58" cy="135" r="6" fill="white" />
+            <circle cx="176" cy="35" r="6" fill="white" />
+            <circle cx="439" cy="274" r="6" fill="white" />
+            <path
+              stroke-width="9"
+              d="M357 63h58m-29-29v58m-21-8 42-42m0 42-42-42"
+            />
+            <path
+              stroke-width="6"
+              d="m58 329-28 25 28 25m52-50 28 25-28 25m-14-62-24 74"
+            />
+          </svg>
+        </div>
       </section>
-      <div class="label">
-        <small>Selected projects</small
-        ><a href="projects.html">All projects →</a>
-      </div>
-      <article id="test-smith">
-        <span class="num">01</span>
-        <div>
-          <h2><a href="projects.html#test-smith">TestSmith</a></h2>
-          <small>Python · LangChain · Gemini</small>
-          <p>Tagging programming problems with Gemini</p>
-        </div>
-        <div class="end">
-          <a aria-label="Read about TestSmith" href="projects.html#test-smith"
-            >↗</a
-          ><small>2025</small>
-        </div>
-      </article>
-      <article id="cai">
-        <span class="num">02</span>
-        <div>
-          <h2><a href="projects.html#cai">7-ELEVEN sign inspection</a></h2>
-          <small>Python · Keras · Streamlit</small>
-          <p>Sorting maintenance photos into four priority levels</p>
-        </div>
-        <div class="end">
-          <a
-            aria-label="Read about 7-ELEVEN sign inspection"
-            href="projects.html#cai"
-            >↗</a
-          ><small>2024</small>
-        </div>
-      </article>
-      <article id="food-order-frontend">
-        <span class="num">03</span>
-        <div>
-          <h2>
-            <a href="projects.html#food-order-frontend"
-              >Food ordering frontend</a
+      <section class="work">
+        <div class="heading">
+          <h2>Selected work</h2>
+          <a href="projects.html"
+            >All projects
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
             >
-          </h2>
-          <small>Angular · TypeScript</small>
-          <p>Connecting customer checkout and admin order views</p>
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
         </div>
-        <div class="end">
-          <a
-            aria-label="Read about Food ordering frontend"
-            href="projects.html#food-order-frontend"
-            >↗</a
-          ><small>2026</small>
+        <div class="gallery">
+          <a class="tile" href="projects.html#test-smith"
+            ><img src="assets/test-smith.svg" width="520" height="310" alt="" />
+            <h3>
+              TestSmith<svg
+                width="18"
+                height="18"
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </h3>
+            <p>Tag programming problems by algorithm, straight from a PDF.</p>
+            <small>Python, LangChain, Gemini</small></a
+          ><a class="tile" href="projects.html#cai"
+            ><img src="assets/cai.svg" width="520" height="310" alt="" />
+            <h3>
+              7-ELEVEN sign inspection<svg
+                width="18"
+                height="18"
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </h3>
+            <p>Prioritize store sign repairs from batches of photos.</p>
+            <small>Keras, Streamlit, Python</small></a
+          ><a class="tile" href="projects.html#food-order-frontend"
+            ><img
+              src="assets/food-order-frontend.svg"
+              width="520"
+              height="310"
+              alt=""
+            />
+            <h3>
+              Food ordering frontend<svg
+                width="18"
+                height="18"
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M4 16 16 4M5 4h11v11" />
+              </svg>
+            </h3>
+            <p>Connect ordering, checkout and the restaurant’s admin view.</p>
+            <small>Angular, TypeScript</small></a
+          >
         </div>
-      </article>
+      </section>
+      <section class="highlights">
+        <h2>Experience &amp; awards</h2>
+        <div>
+          <a href="about.html#softsquare"
+            ><small>SoftSquare</small>From software development intern to
+            part-time developer
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg></a
+          ><a href="about.html#aihack-final"
+            ><small>Aihack Thailand 2026</small>Top 10 on the final AUC
+            leaderboard
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
+        </div>
+      </section>
     </main>
     <footer>
-      Thagul Nantasuwan
       <div>
-        <a href="mailto:thagul2550@gmail.com"
-          >Email <span aria-hidden="true">↗</span></a
-        >
-        &nbsp;
-        <a href="https://github.com/thagul2550"
-          >GitHub <span aria-hidden="true">↗</span></a
-        >
+        <small>Get in touch</small
+        ><a href="mailto:thagul2550@gmail.com"
+          >thagul2550@gmail.com
+          <svg
+            width="18"
+            height="18"
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M4 16 16 4M5 4h11v11" /></svg
+        ></a>
       </div>
+      <a href="https://github.com/thagul2550"
+        >GitHub
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </footer>
   </body>
 </html>

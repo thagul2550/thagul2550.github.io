@@ -2,33 +2,59 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Projects | Thagul Nantasuwan</title>
     <meta
       name="description"
-      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+      content="Explore TestSmith, 7-ELEVEN sign inspection and food ordering with links to the code."
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/tn.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=3" />
   </head>
-  <body>
+  <body class="projects">
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-      <a class="brand" href="index.html">TN<span>.</span></a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a aria-current="page" href="projects.html">Projects</a>
-        <a href="about.html">About</a>
-        <a href="certificate.html">Certificates</a>
+      <a class="brand" aria-label="Thagul Nantasuwan home" href="index.html"
+        ><svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true">
+          <path
+            fill="#234fe3"
+            d="M0 4h28l-5 8h-7v24H7V12H0zm21 15L31 4l9 16V4h8v32h-8L29 18v18h-8z"
+          /></svg
+      ></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a
+        ><a href="projects.html" aria-current="page">Projects</a
+        ><a href="about.html">About</a
+        ><a href="certificate.html">Certificates</a>
       </nav>
+      <a class="contact" href="mailto:thagul2550@gmail.com"
+        >Email me
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </header>
-    <main>
-      <h1>Projects<span>.</span></h1>
+    <main id="main">
+      <h1>Projects</h1>
       <article id="test-smith">
-        <span class="num">01</span>
+        <img src="assets/test-smith.svg" width="520" height="310" alt="" />
         <div>
-          <h2>
-            <a href="https://github.com/thagul2550/test-smith">TestSmith</a>
-          </h2>
-          <small>Python · LangChain · Gemini</small>
+          <small>Python, LangChain, Gemini · 2025</small>
+          <h2>TestSmith</h2>
           <p>
             A programming problem can involve several algorithms. TestSmith
             converts a PDF into Markdown and asks Gemini to pick relevant tags
@@ -46,22 +72,26 @@
               >Team repository ↗</a
             >
           </p>
-        </div>
-        <div class="end">
-          <a href="https://github.com/thagul2550/test-smith"
-            >Tagger code <span aria-hidden="true">↗</span></a
-          ><small>2025</small>
+          <a class="code" href="https://github.com/thagul2550/test-smith"
+            >Tagger code
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
         </div>
       </article>
       <article id="cai">
-        <span class="num">02</span>
+        <img src="assets/cai.svg" width="520" height="310" alt="" />
         <div>
-          <h2>
-            <a href="https://github.com/thagul2550/cai"
-              >7-ELEVEN sign inspection</a
-            >
-          </h2>
-          <small>Python · Keras · Streamlit</small>
+          <small>Keras, Streamlit, Python · 2024</small>
+          <h2>7-ELEVEN sign inspection</h2>
           <p>
             Which signs need attention first? The app takes a batch of photos,
             prepares each image for a Keras classifier and displays a
@@ -69,47 +99,85 @@
             score.
           </p>
           <strong>Best Innovation Award, CP ALL’s CAI Camp Gen 7.</strong>
-        </div>
-        <div class="end">
-          <a href="https://github.com/thagul2550/cai"
-            >Source code <span aria-hidden="true">↗</span></a
-          ><small>2024</small>
+          <a class="code" href="https://github.com/thagul2550/cai"
+            >Source code
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
         </div>
       </article>
       <article id="food-order-frontend">
-        <span class="num">03</span>
+        <img
+          src="assets/food-order-frontend.svg"
+          width="520"
+          height="310"
+          alt=""
+        />
         <div>
-          <h2>
-            <a href="https://github.com/thagul2550/food-order-frontend"
-              >Food ordering frontend</a
-            >
-          </h2>
-          <small>Angular · TypeScript</small>
+          <small>Angular, TypeScript · 2026</small>
+          <h2>Food ordering frontend</h2>
           <p>
             Customers can browse menus, place orders and review past purchases.
             An admin view handles incoming orders. Angular route guards control
             navigation, and an HTTP interceptor attaches a bearer token to API
             requests.
           </p>
-        </div>
-        <div class="end">
-          <a href="https://github.com/thagul2550/food-order-frontend"
-            >Source code <span aria-hidden="true">↗</span></a
-          ><small>2026</small>
+          <a
+            class="code"
+            href="https://github.com/thagul2550/food-order-frontend"
+            >Source code
+            <svg
+              width="18"
+              height="18"
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
         </div>
       </article>
     </main>
     <footer>
-      Thagul Nantasuwan
       <div>
-        <a href="mailto:thagul2550@gmail.com"
-          >Email <span aria-hidden="true">↗</span></a
-        >
-        &nbsp;
-        <a href="https://github.com/thagul2550"
-          >GitHub <span aria-hidden="true">↗</span></a
-        >
+        <small>Get in touch</small
+        ><a href="mailto:thagul2550@gmail.com"
+          >thagul2550@gmail.com
+          <svg
+            width="18"
+            height="18"
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M4 16 16 4M5 4h11v11" /></svg
+        ></a>
       </div>
+      <a href="https://github.com/thagul2550"
+        >GitHub
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </footer>
   </body>
 </html>

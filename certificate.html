@@ -2,98 +2,177 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Certificates | Thagul Nantasuwan</title>
     <meta
       name="description"
-      content="Thagul Nantasuwan · Computer engineering at Chulalongkorn University. Applied AI, computer vision and web development."
+      content="Browse training, competition and AI certificates."
     />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/tn.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/style.css?v=3" />
   </head>
-  <body>
+  <body class="certificate">
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-      <a class="brand" href="index.html">TN<span>.</span></a>
-      <nav>
-        <a href="index.html">Home</a> <a href="projects.html">Projects</a>
-        <a href="about.html">About</a>
-        <a aria-current="page" href="certificate.html">Certificates</a>
+      <a class="brand" aria-label="Thagul Nantasuwan home" href="index.html"
+        ><svg viewBox="0 0 48 40" width="48" height="40" aria-hidden="true">
+          <path
+            fill="#234fe3"
+            d="M0 4h28l-5 8h-7v24H7V12H0zm21 15L31 4l9 16V4h8v32h-8L29 18v18h-8z"
+          /></svg
+      ></a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a><a href="projects.html">Projects</a
+        ><a href="about.html">About</a
+        ><a href="certificate.html" aria-current="page">Certificates</a>
       </nav>
+      <a class="contact" href="mailto:thagul2550@gmail.com"
+        >Email me
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </header>
-    <main>
-      <h1>Certificates<span>.</span></h1>
+    <main id="main">
+      <h1>Certificates</h1>
       <h2>2026</h2>
       <section id="aihack-selection">
         <strong>Aihack Thailand 2026 · Selection round</strong>
         <p>Certificate of participation · November 7–14, 2026</p>
-        <a href="about.html#aihack-final">See the final round result and team photo →</a>
+        <a href="about.html#aihack-final"
+          >See the final round result and team photo →</a
+        >
       </section>
       <p>
-        Foundation AI (Theory),
-        AIAT · April<br />Super AI Engineer Season 6 · Three practice hackathons
-        in March
+        Foundation AI (Theory), AIAT · April<br />Super AI Engineer Season 6 ·
+        Three practice hackathons in March
       </p>
       <div class="label">
-        <small>Earlier certificates · Open to view</small>
+        <label
+          >Find a certificate
+          <input
+            type="search"
+            id="search"
+            placeholder="Search by title"
+            autocomplete="off" /></label
+        ><output aria-live="polite"></output>
       </div>
-      <a class="cert" href="assets/images/superai.png"
-        >Foundation AI (Theory) <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/posn.jpg">POSN Camp <span>↗</span></a>
-      <a class="cert" href="assets/images/aiat.jpg"
-        >AI Beginner <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/cai.png"
-        >CAI Camp Gen 7 <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/supa.png"
-        >AI Innovator Show & Share Day: South Region <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/Ai.jpg"
-        >Super AI Engineer Season 5 (National AI Exhibition) <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/WRG.png">WRG <span>↗</span></a>
-      <a class="cert" href="assets/images/google.png"
-        >Google AI Essentials <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/cyber2025.png"
-        >Thailand Cyber Top Talent 2025(Senior) <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/ai-engineer.png"
-        >AI Engineer <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/cyber2024.png"
-        >Thailand Cyber Top Talent 2024(Junior) <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/vision.png"
-        >Professional Computer Vision Development with OpenCV <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/dt.png"
-        >Business Design for Success through Design Thinking <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/py.png"
-        >Python Programming Upskilling for Developer Path <span>↗</span></a
-      >
-      <a class="cert" href="assets/images/nn.png"
-        >Deep dive into Neural Network AI <span>↗</span></a
-      >
+      <div class="cert-list">
+        <div hidden>
+          <small>Certificate gallery</small>
+        </div>
+        <a class="cert" href="assets/images/superai.png"
+          >Foundation AI (Theory) <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/posn.jpg"
+          >POSN Camp <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/aiat.jpg"
+          >AI Beginner <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/cai.png"
+          >CAI Camp Gen 7 <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/supa.png"
+          >AI Innovator Show & Share Day: South Region <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/Ai.jpg"
+          >Super AI Engineer Season 5 (National AI Exhibition) <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/WRG.png">WRG <span>↗</span></a>
+        <a class="cert" href="assets/images/google.png"
+          >Google AI Essentials <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/cyber2025.png"
+          >Thailand Cyber Top Talent 2025 (Senior) <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/ai-engineer.png"
+          >AI Engineer <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/cyber2024.png"
+          >Thailand Cyber Top Talent 2024 (Junior) <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/vision.png"
+          >Professional Computer Vision Development with OpenCV
+          <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/dt.png"
+          >Business Design for Success through Design Thinking <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/py.png"
+          >Python Programming Upskilling for Developer Path <span>↗</span></a
+        >
+        <a class="cert" href="assets/images/nn.png"
+          >Deep Dive into Neural Network AI <span>↗</span></a
+        >
+      </div>
     </main>
     <footer>
-      Thagul Nantasuwan
       <div>
-        <a href="mailto:thagul2550@gmail.com"
-          >Email <span aria-hidden="true">↗</span></a
-        >
-        &nbsp;
-        <a href="https://github.com/thagul2550"
-          >GitHub <span aria-hidden="true">↗</span></a
-        >
+        <small>Get in touch</small
+        ><a href="mailto:thagul2550@gmail.com"
+          >thagul2550@gmail.com
+          <svg
+            width="18"
+            height="18"
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M4 16 16 4M5 4h11v11" /></svg
+        ></a>
       </div>
+      <a href="https://github.com/thagul2550"
+        >GitHub
+        <svg
+          width="18"
+          height="18"
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 16 16 4M5 4h11v11" /></svg
+      ></a>
     </footer>
     <dialog aria-label="Certificate preview">
       <form method="dialog"><button>Close ×</button></form>
       <img alt="" />
     </dialog>
     <script>
+      const search = document.querySelector("#search"),
+        items = [...document.querySelectorAll(".cert")];
+      function filter() {
+        let count = 0;
+        for (const a of items) {
+          a.hidden = !a.textContent
+            .toLowerCase()
+            .includes(search.value.trim().toLowerCase());
+          if (!a.hidden) count++;
+        }
+        document.querySelector("output").textContent = count
+          ? count + " of " + items.length + " shown"
+          : "No matches. Try another title.";
+      }
+      search.addEventListener("input", filter);
+      filter();
       const preview = document.querySelector("dialog");
       const image = preview.querySelector("img");
       document.querySelectorAll(".cert").forEach((link) =>
