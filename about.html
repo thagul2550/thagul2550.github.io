@@ -17,7 +17,7 @@
       crossorigin
     />
     <script>document.documentElement.dataset.theme=localStorage.getItem("portfolio-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");</script>
-    <link rel="stylesheet" href="css/style.css?v=13" />
+    <link rel="stylesheet" href="css/style.css?v=14" />
   </head>
   <body class="about">
     <a class="skip" href="#main">Skip to content</a>
@@ -43,15 +43,20 @@
     <main id="main">
       <script src="assets/language.js?v=12" defer></script>
       <script src="assets/theme.js?v=1" defer></script>
-      <h1>About me</h1>
-      <section class="bio">
-        <div>
+      <section class="bio about-hero" aria-labelledby="about-title">
+        <div class="about-copy">
+          <p class="about-kicker" data-th="นิสิตวิศวกรรมคอมพิวเตอร์">Computer engineering student</p>
+          <h1 id="about-title">About me</h1>
           <h2>Software development &amp; applied AI</h2>
-          <p>
+          <p data-th="เริ่มจากการแข่งขันเขียนโปรแกรมด้วย C และ C++ ปัจจุบันฝึกใช้ Python และ TypeScript ผ่านโปรเจกต์ เช่น การจำแนกภาพป้ายและการทำเว็บสั่งอาหาร">
             I started with competitive programming in C and C++. I now work with
             Python and TypeScript, from classifying sign photos to building a
             food ordering interface.
           </p>
+          <p class="about-skill-label" data-th="เทคโนโลยีที่เคยใช้">Tools I've explored</p>
+          <ul class="about-skills" aria-label="Tools I've explored">
+            <li>C</li><li>C++</li><li>Python</li><li>TypeScript</li>
+          </ul>
           <p>
             <a href="https://github.com/thagul2550"
               >GitHub <span aria-hidden="true">↗</span></a
