@@ -13,6 +13,7 @@ function setLanguage(lang) {
   let node;
   while ((node = walker.nextNode())) {
     if (!node.parentElement) continue;
+    if (node.parentElement.closest("[data-th]")) continue;
     const siblings = groups.get(node.parentElement) ?? [];
     siblings.push(node);
     groups.set(node.parentElement, siblings);
