@@ -16,7 +16,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="css/style.css?v=11" />
+    <script>document.documentElement.dataset.theme=localStorage.getItem("portfolio-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");</script>
+    <link rel="stylesheet" href="css/style.css?v=12" />
   </head>
   <body class="contact-page">
     <a class="skip" href="#main">Skip to content</a>
@@ -36,9 +37,11 @@
         <button type="button" data-language-toggle="en" aria-pressed="true">EN</button>
         <button type="button" data-language-toggle="th" aria-pressed="false">TH</button>
       </div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span aria-hidden="true">☾</span></button>
     </header>
     <main id="main">
       <script src="assets/language.js?v=12" defer></script>
+      <script src="assets/theme.js?v=1" defer></script>
       <section class="profile-layout" id="contact-details" aria-labelledby="profile-name">
         <div class="profile-photo">
           <img
