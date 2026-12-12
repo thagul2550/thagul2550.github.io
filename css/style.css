@@ -321,6 +321,15 @@ footer div a {
   font-size: clamp(17px, 2.2vw, 30px);
   letter-spacing: -0.04em;
 }
+.footer-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+}
+.footer-contact .footer-channels a {
+  font-size: 16px;
+  letter-spacing: 0;
+}
 article,
 .detail {
   padding: 42px 0;
