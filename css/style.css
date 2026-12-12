@@ -157,6 +157,9 @@ small,
   letter-spacing: -0.065em;
   margin: 19px 0 26px;
 }
+html[lang="en"] .name-th,
+html[lang="th"] .name-en { display: none; }
+.hero h1 .name-th { letter-spacing: -0.025em; }
 .intro p:not(.role) {
   font-size: clamp(17px, 1.4vw, 20px);
   max-width: 49ch;
