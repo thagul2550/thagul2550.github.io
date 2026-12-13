@@ -87,9 +87,20 @@ for (const link of document.querySelectorAll(".cert")) {
     e.preventDefault();
     const row = link.closest(".record");
     const title =
+      link.dataset.certificateTitle ||
       row.querySelector("h3").textContent + " · " + row.dataset.year;
     dialog.querySelector("b").textContent = title;
     image.alt = title;
+    dialog.querySelector(".preview-error").hidden = true;
+    image.onload = () => {
+      dialog.querySelector(".preview-error").hidden = true;
+    };
+    image.onerror = () => {
+      dialog.querySelector(".preview-error").hidden = false;
+    };
+    const original = dialog.querySelector(".preview-open");
+    original.href = link.href;
+    original.hidden = false;
     image.src = link.href;
     dialog.showModal();
   });

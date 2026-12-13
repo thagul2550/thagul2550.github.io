@@ -1086,6 +1086,12 @@ body.about .detail { gap: 4.5%; padding: 27px 24px; margin: 10px 0; }
 body.about .detail h2 { font-size: clamp(24px, 2.4vw, 32px); }
 body.certificate .record { gap: 16px; padding: 18px 15px; }
 body.certificate .record h3 { font-size: 18px; }
+.cert-list { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 7px; }
+.cert-list a { white-space: nowrap; }
+.event-certificates { display: flex; flex-wrap: wrap; gap: 5px 22px; margin: 10px 0 16px; padding-left: 18px; }
+.event-certificates a { font-size: 14px; }
+.preview-open { display: inline-block; margin: 10px 12px 2px 0; }
+.preview-error { margin: 10px 0 0; color: #9b2f27; }
 body.contact-page .profile-copy h1 { font-size: clamp(40px, 5vw, 62px); }
 .footer-contact .footer-channels a { font-size: 15px; }
 :root[data-theme="dark"] header { background: rgb(20 30 48 / 94%); }
@@ -1108,6 +1114,8 @@ body.contact-page .profile-copy h1 { font-size: clamp(40px, 5vw, 62px); }
   body.about .detail { gap: 16px; padding: 22px 18px; }
   body.certificate .record { grid-template-columns: 1fr; gap: 7px; }
   body.certificate .record a { white-space: normal; }
+  .cert-list a { white-space: normal; }
+  .event-certificates { display: grid; gap: 3px; }
   body.contact-page .profile-copy h1 { font-size: clamp(40px, 10vw, 54px); }
   footer { align-items: flex-start; }
   .footer-channels { gap: 6px 16px; }
