@@ -1088,6 +1088,7 @@ body.certificate .record { gap: 16px; padding: 18px 15px; }
 body.certificate .record h3 { font-size: 18px; }
 .cert-list { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 7px; }
 .cert-list a { white-space: nowrap; }
+.record-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 16px; }
 .event-certificates { display: flex; flex-wrap: wrap; gap: 5px 22px; margin: 10px 0 16px; padding-left: 18px; }
 .event-certificates a { font-size: 14px; }
 .preview-open { display: inline-block; margin: 10px 12px 2px 0; }
@@ -1115,6 +1116,7 @@ body.contact-page .profile-copy h1 { font-size: clamp(40px, 5vw, 62px); }
   body.certificate .record { grid-template-columns: 1fr; gap: 7px; }
   body.certificate .record a { white-space: normal; }
   .cert-list a { white-space: normal; }
+  .record-links { justify-content: flex-start; }
   .event-certificates { display: grid; gap: 3px; }
   body.contact-page .profile-copy h1 { font-size: clamp(40px, 10vw, 54px); }
   footer { align-items: flex-start; }
